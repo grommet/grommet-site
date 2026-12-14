@@ -172,6 +172,14 @@ const StepperPage = () => (
             <Example>false</Example>
           </PropertyValue>
         </Property>
+
+        <Property name="aria-label">
+          {/* TODO: auto-generated stub, please review */}
+          <Description>TODO: describe aria-label.</Description>
+          <PropertyValue type="string">
+            <Example>"TODO"</Example>
+          </PropertyValue>
+        </Property>
       </Properties>
 
       <ThemeDoc>
