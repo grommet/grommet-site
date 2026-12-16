@@ -4142,7 +4142,7 @@ grommet-theme-hpe@^5.5.0:
 
 "grommet@https://github.com/grommet/grommet/tarball/stable":
   version "2.59.0"
-  resolved "https://github.com/grommet/grommet/tarball/stable#02d5fef284e17c6162d16845d4cdd2b63a6ceb6f"
+  resolved "https://github.com/grommet/grommet/tarball/stable#3d388ebd261ee28a7e5fb0bd5c96493e07c91012"
   dependencies:
     "@emotion/is-prop-valid" "^1.4.0"
     grommet-icons "^4.14.0"

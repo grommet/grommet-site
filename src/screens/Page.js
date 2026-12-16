@@ -69,6 +69,17 @@ const PagePage = () => (
       </Properties>
 
       <ThemeDoc>
+        <Property name="page.container">
+          <Description>
+            Styles the outer Page container. Supports background, border,
+            elevation, height, margin, pad, round, and width, plus gap. Explicit
+            Page props override these theme defaults.
+          </Description>
+          <PropertyValue type="object">
+            <Example>{`{ pad: "large", gap: "medium" }`}</Example>
+          </PropertyValue>
+        </Property>
+
         <Property name="page.wide.alignSelf">
           <Description>How to align the content on a Page.</Description>
           <PropertyValue type="string">
@@ -80,7 +91,12 @@ const PagePage = () => (
         </Property>
 
         <Property name="page.wide.width">
-          <Description>The min and max width of the content.</Description>
+          <Description>
+            The width of the content, or its minimum and maximum widths.
+          </Description>
+          <PropertyValue type="string">
+            <Example>"100%"</Example>
+          </PropertyValue>
           <PropertyValue type="object">
             <Example
               defaultValue
@@ -120,7 +136,12 @@ const PagePage = () => (
         </Property>
 
         <Property name="page.narrow.width">
-          <Description>The min and max width of the content.</Description>
+          <Description>
+            The width of the content, or its minimum and maximum widths.
+          </Description>
+          <PropertyValue type="string">
+            <Example>"100%"</Example>
+          </PropertyValue>
           <PropertyValue type="object">
             <Example defaultValue>{`{ min: "medium", max: "large" }`}</Example>
           </PropertyValue>
@@ -158,7 +179,12 @@ const PagePage = () => (
         </Property>
 
         <Property name="page.full.width">
-          <Description>The min and max width of the content.</Description>
+          <Description>
+            The width of the content, or its minimum and maximum widths.
+          </Description>
+          <PropertyValue type="string">
+            <Example>"100%"</Example>
+          </PropertyValue>
           <PropertyValue type="object">
             <Example defaultValue>{`{ min: "medium", max: "100%" }`}</Example>
           </PropertyValue>

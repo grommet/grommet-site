@@ -40,11 +40,31 @@ const DateTimeInputPage = () => (
           </PropertyValue>
         </Property>
 
+        <Property name="calendarProps">
+          <Description>
+            Any properties to pass on to the underlying Calendar.
+          </Description>
+          <PropertyValue type="object">
+            <Example>{`{}`}</Example>
+          </PropertyValue>
+        </Property>
+
         <Property name="disabled">
           <Description>Whether the DateTimeInput is disabled.</Description>
           <PropertyValue type="boolean">
             <Example>true</Example>
             <Example>false</Example>
+          </PropertyValue>
+        </Property>
+
+        <Property name="dropProps">
+          <Description>
+            Any properties to pass on to the underlying Drop when not inline.
+          </Description>
+          <PropertyValue type="object">
+            <Example defaultValue>
+              {`{ align: { top: "bottom", left: "left" } }`}
+            </Example>
           </PropertyValue>
         </Property>
 
@@ -81,8 +101,10 @@ const DateTimeInputPage = () => (
 
         <Property name="locale">
           <Description>
-            The locale string for date and time formatting. If not specified,
-            defaults to the browser's locale.
+            The locale string for date and time formatting, including the
+            calendar labels. If not specified, defaults to the browser's locale.
+            The locale can be overridden for the calendar with
+            calendarProps.locale.
           </Description>
           <PropertyValue type="string">
             <Example>"en-US"</Example>
@@ -266,7 +288,11 @@ const DateTimeInputPage = () => (
         </Property>
 
         <Property name="dateTimeInput.drop.height">
-          <Description>The height of the DateTimeInput drop.</Description>
+          <Description>
+            An optional fixed height for the DateTimeInput drop. By default, the
+            drop height follows the calendar size, including its theme daySize
+            and calendarProps.size.
+          </Description>
           <PropertyValue type="string">
             <Example>"medium"</Example>
           </PropertyValue>
