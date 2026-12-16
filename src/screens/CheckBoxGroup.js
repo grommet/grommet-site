@@ -8,9 +8,11 @@ import {
   PropertyValue,
   Description,
   Example,
+  ThemeDoc,
 } from '../components/Doc';
 import Item from './Components/Item';
 import { GenericBool } from '../utils/genericPropExamples';
+import { GenericExtend } from '../utils/genericThemeExamples';
 
 const CheckBoxGroupPage = () => (
   <Page>
@@ -158,6 +160,37 @@ const CheckBoxGroupPage = () => (
           </PropertyValue>
         </Property>
       </Properties>
+
+      <ThemeDoc>
+        <Property name="checkBoxGroup.container">
+          <Description>
+            Box-part styles for the CheckBoxGroup container. Supports
+            background, border, elevation, height, margin, pad, round, and
+            width.
+          </Description>
+          <PropertyValue type="object">
+            <Example>
+              {`{
+  background: 'background-back',
+  border: { color: 'border', size: '1px' },
+  elevation: 'none',
+  height: '40px',
+  margin: { bottom: 'xsmall' },
+  pad: 'small',
+  round: 'xsmall',
+  width: { min: '240px' },
+}`}
+            </Example>
+          </PropertyValue>
+        </Property>
+
+        <Property name="checkBoxGroup.container.extend">
+          <Description>
+            Any additional style for the CheckBoxGroup container.
+          </Description>
+          <GenericExtend />
+        </Property>
+      </ThemeDoc>
     </ComponentDoc>
   </Page>
 );
