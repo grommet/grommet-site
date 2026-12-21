@@ -206,7 +206,8 @@ const GrommetPage = () => (
         <Property name="themeMode">
           <Description>
             Dark vs. light theme variation. Default is unspecified and left to
-            theme. Auto defaults to the system preferred theme mode.
+            the theme's defaultMode. Auto defaults to the system preferred theme
+            mode.
           </Description>
           <PropertyValue type="string">
             <Example>"dark"</Example>
@@ -540,6 +541,17 @@ const GrommetPage = () => (
       </Properties>
 
       <ThemeDoc>
+        <Property name="defaultMode">
+          <Description>
+            The theme's preferred mode, dark or light. It is used when the
+            themeMode prop is not set on Grommet.
+          </Description>
+          <PropertyValue type="string">
+            <Example>"dark"</Example>
+            <Example>"light"</Example>
+          </PropertyValue>
+        </Property>
+
         <Property name="grommet.extend">
           <Description>Any additional style for Grommet.</Description>
           <GenericExtend />
