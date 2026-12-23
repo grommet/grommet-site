@@ -1387,7 +1387,7 @@ const ButtonPage = () => (
         <Property name="button.intelligentPad">
           <Description>
             This provides the ability to opt-out of the intelligent padding that
-            automaticlly subtracts border width from button padding.
+            automatically subtracts border width from button padding.
           </Description>
           <GenericBoolTrue />
         </Property>
