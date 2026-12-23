@@ -101,7 +101,7 @@ const NameValueListPage = () => (
 
         <Property name="pairProps">
           <Description>
-            The orienation to layout the name and value.
+            The orientation to layout the name and value.
           </Description>
           <PropertyValue type="object">
             <Example defaultValue>{`{ direction: "column" }`}</Example>
