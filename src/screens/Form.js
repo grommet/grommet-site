@@ -143,8 +143,8 @@ const FormPage = () => (
 
         <Property name="kind">
           <Description>
-            A string that can be passsed to Form to indicate if a user wants
-            seperate styling for formfield label in which `formField.kind.label`
+            A string that can be passed to Form to indicate if a user wants
+            separate styling for formfield label in which `formField.kind.label`
             can be used.
           </Description>
           <PropertyValue type="string">
