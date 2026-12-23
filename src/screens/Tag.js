@@ -272,7 +272,7 @@ const TagPage = () => (
 
         <Property name="tag.pad">
           <Description>
-            The amount of padding around the Box contents. May be overidden by
+            The amount of padding around the Box contents. May be overridden by
             size specific values below.
           </Description>
           <PropertyValue type="object">
