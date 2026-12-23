@@ -149,7 +149,7 @@ const DropPage = () => (
           <Description>
             By default, Drop is rendered using a React Portal, which places it
             outside the current DOM hierarchy as a child of the body. Sometimes,
-            this isn't desireable and specifying inline indicates that it should
+            this isn't desirable and specifying inline indicates that it should
             be rendered directly as a child of its parent comoponent.
           </Description>
           <GenericBool />
